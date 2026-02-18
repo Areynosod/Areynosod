@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Angel Reynoso 👋
+### Software Developer | JavaScript, TypeScript, React, React Native
 
-<!--
-**Areynosod/Areynosod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Developer specialized in the **React ecosystem**, focused on building high-performance web and mobile applications.
 
-Here are some ideas to get you started:
+My expertise spans from industry-standard frameworks like **Next.js** to bleeding-edge solutions like **TanStack Start**. I architect type-safe, scalable systems using **Hono, Drizzle, and Supabase**, with a strong focus on clean code and System Design. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack
+
+- **Frontend & Mobile:** JavaScript, TypeScript, React, Next.js, React Native (Expo), TanStack Start, htmx, Tailwind CSS.
+- **Backend & DB:** Hono, Express, Supabase, Drizzle ORM, PostgreSQL, RESTful APIs.
+- **State & Validation:** TanStack Query, Zod, Yup, React Hook Form.
